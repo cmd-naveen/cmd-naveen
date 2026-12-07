@@ -2,7 +2,7 @@
 
 I've spent 10 years growing content sites through organic search. I took one site from 100K to 5.6M monthly visitors and built another from zero to 4M, with no paid traffic.
 
-Since 2024 I've been building the systems behind that work with AI coding tools: an AI content team that runs in the cloud, WordPress themes and plugins, and a couple of apps of my own. I'm not a programmer by training. I write the spec, direct the AI agents that write the code, test what comes out and run it in production. I'm self-taught, and I'm based in Gurugram, India.
+Since 2024 I've been building the systems behind that work with AI coding tools: an AI content team that runs in the cloud, WordPress themes and plugins, and a couple of apps of my own. I'm not a programmer by training. I write the spec, work out how the APIs and services connect, direct the AI agents that write the code, test what comes out and run it in production. I'm self-taught, and I'm based in Gurugram, India.
 
 ## What I've built
 
@@ -46,7 +46,7 @@ SEO and content come first: keyword research, content strategy, technical SEO an
 | | |
 |---|---|
 | SEO and analytics | Google Search Console, Google Analytics 4, Microsoft Clarity, DataForSEO, Merchant Center |
-| Building | Claude Code and AI coding agents, spec writing, prompt design, testing and release |
+| Building | Claude Code and AI coding agents, spec writing, API integration, prompt design, testing and release |
 | AI and automation | Multi-agent pipelines, Claude and OpenAI APIs, Google Sheets automation |
 | Platforms | WordPress, Shopify, Chrome Web Store, Cloudflare, DigitalOcean, GitHub |
 
