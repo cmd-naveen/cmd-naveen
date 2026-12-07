@@ -1,4 +1,4 @@
-<img src="./assets/banner.svg" alt="Naveen Kumar. I grow content sites through search and build the tools that run them." width="100%" />
+<img src="./assets/banner.svg" alt="Naveen Kumar. I automate the parts of publishing nobody wants to do twice. The rest I build out of curiosity." width="100%" />
 
 I've spent 10 years growing content sites through organic search. I took one site from 100K to 5.6M monthly visitors and built another from zero to 4M, with no paid traffic.
 
