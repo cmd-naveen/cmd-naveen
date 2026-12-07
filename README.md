@@ -39,19 +39,16 @@ Since 2024 I've been building the systems behind that work myself: an AI content
 
 ## How I work
 
-- **SEO and content first.** Keyword research, content strategy, technical SEO and the editorial pipeline from keyword to published article.
-- **Then I build what the work needs.** If a process is slow or expensive, I automate it. If a theme or plugin gets in the way, I write my own.
-- **Rules in code, judgement in models.** In my AI systems, hard rules are enforced by code and a human owns the rulebook.
+SEO and content come first: keyword research, content strategy, technical SEO and the pipeline from keyword to published article. When a process is slow or expensive I automate it, and when a theme or plugin gets in the way I write my own. In the AI systems I build, code enforces the hard rules and a person owns the rulebook.
 
 ## Tools I use
 
-**SEO and analytics:** Google Search Console, Google Analytics 4, Microsoft Clarity, DataForSEO, Merchant Center
-
-**Web:** WordPress (themes, plugins, blocks), PHP, Shopify Liquid, JavaScript, TypeScript, React, Next.js, Tailwind CSS
-
-**AI and automation:** Claude and OpenAI APIs, multi-agent pipelines, Python, Google Apps Script
-
-**Apps and infrastructure:** Swift and SwiftUI, Chrome extensions, PostgreSQL, Docker, Cloudflare, DigitalOcean
+| | |
+|---|---|
+| SEO and analytics | Google Search Console, Google Analytics 4, Microsoft Clarity, DataForSEO, Merchant Center |
+| Web | WordPress (themes, plugins, blocks), PHP, Shopify Liquid, JavaScript, TypeScript, React, Next.js, Tailwind CSS |
+| AI and automation | Claude and OpenAI APIs, multi-agent pipelines, Python, Google Apps Script |
+| Apps and infrastructure | Swift and SwiftUI, Chrome extensions, PostgreSQL, Docker, Cloudflare, DigitalOcean |
 
 ## Find me
 
