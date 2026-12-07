@@ -9,8 +9,8 @@ Since 2024 I've been building the systems behind that work with AI coding tools:
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/cmd-naveen/lf-worker"><img src="./assets/lf-worker-dashboard.jpg" alt="LF Worker dashboard" /></a>
-      <h3><a href="https://github.com/cmd-naveen/lf-worker">LF Worker</a></h3>
+      <a href="https://github.com/cmd-naveen/ai-content-agents"><img src="./assets/ai-content-agents-dashboard.jpg" alt="AI Content Agents dashboard" /></a>
+      <h3><a href="https://github.com/cmd-naveen/ai-content-agents">AI Content Agents</a></h3>
       <p>A cloud team of five AI agents that researches, writes, designs, reviews and schedules WordPress articles, with rules enforced by code and a live dashboard.</p>
       <p><sub>Stack: Python, PostgreSQL, FastAPI, Claude API, Docker</sub></p>
     </td>
